@@ -1,5 +1,3 @@
-DOCKER
-
 I-	PRESENTATION
 
 Docker  est un outil conçu pour faciliter la création, le déploiement et l'exécution d'applications à l'aide de conteneurs. Les conteneurs permettent à un développeur de conditionner une application avec toutes les pièces dont il a besoin, telles que des bibliothèques et autres dépendances, et de l'expédier dans un package unique. Ainsi, grâce au conteneur, le développeur peut être assuré que l'application s'exécutera sur toute autre machine Linux, quels que soient les paramètres personnalisés de cette machine susceptibles de différer de la machine utilisée pour l'écriture et le test du code.
