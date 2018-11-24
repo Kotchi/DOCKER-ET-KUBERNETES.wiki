@@ -5,6 +5,7 @@ Principalement compatible avec Docker, Kubernetes peut fonctionner avec n’impo
 Kubernetes est hébergé par la Cloud Native Computing Foundation (CNCF)
 
 II-	AVANTAGES :
+
 Le principal avantage de la technologie Kubernetes est qu'elle vous offre une plateforme dédiée à la planification et à l'exécution de conteneurs sur des clusters de machines physiques ou virtuelles. Autrement dit, elle vous aide à mettre en œuvre et à utiliser une infrastructure de conteneurs dans vos environnements de production. Kubernetes vise avant tout l'automatisation des tâches opérationnelles, c'est pourquoi cette technologie vous permet d'effectuer un grand nombre des tâches que d'autres plateformes d'applications et systèmes de gestion vous permettent déjà de faire, mais pour vos conteneurs.
 Avec Kubernetes, vous pouvez :
 •	orchestrer des conteneurs sur plusieurs hôtes ;
